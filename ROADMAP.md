@@ -258,7 +258,6 @@ across 13,440 trials. Before expanding coverage, review the effect of
 uneven positive evidence, test conditional preferences in the scene
 that activates them and repeat the blind comparison. Keep the 35 pairs
 selected for visible differences separate from frequency estimates.
-See `Evidence/GraphEngine/Calibration/Batch/Pass01/` in the workspace.
 
 The second pass runs offline under `.local/Pilot/v2/`. Review the broad
 table and the seven-axis study separately. The judge assesses missing

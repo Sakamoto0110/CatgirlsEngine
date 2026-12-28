@@ -4,7 +4,7 @@ This is the author review packet for [CGE-TODO-003](../TODO.md#calibrate-and-qua
 
 ## Catalog and current defaults
 
-The active 2.5.2 source entry is `/prefabs/104` in `CatgirlsStudio/data/prefabs.json`. Its label is “Selfie de corpo inteiro no espelho” and its category is “Em pé”. The installed SDK graph identifies it as `prefabs#/k:prefabs/id:mirror-selfie-full`, with source ID `mirror-selfie-full`. All four source files in the Studio and Explorer 2.5.2 worktrees match the installed catalog manifest.
+The active 2.5.2 source entry is `/prefabs/104` in `CatgirlsStudio/data/scenes/2.5/prefabs.json`. Its label is “Selfie de corpo inteiro no espelho” and its category is “Em pé”. The installed SDK graph identifies it as `prefabs#/k:prefabs/id:mirror-selfie-full`, with source ID `mirror-selfie-full`. All four source files in the Studio and Explorer 2.5.2 worktrees match the installed catalog manifest.
 
 | Default field | Effective owner | Canonical target |
 | --- | --- | --- |
@@ -228,9 +228,7 @@ also passed. The candidate and installed SDK both report
 0.1.0.1, ABI 1. Identify the candidate by the DLL SHA-256
 `692b8043d5b88de0968edd749424dcb864dda71332c8c0d3750a5e6b2faf8c32`.
 It remains under `build/cge-todo-003-native/sdk-candidate/` in the Engine
-checkout. The workspace evidence directory
-`Evidence/GraphEngine/Calibration/NativePilot/` contains `native-pilot.json`,
-`sdk-verification.json` and `ctest.log`. The installed SDK and catalog
+checkout. The installed SDK and catalog
 retained their original digests.
 
 ## Original eligibility evidence and replay

@@ -110,8 +110,7 @@ Use an isolated build so the reviewed CGE-TODO-001 executable stays available.
       bundles against the underlying records at near and far camera positions.
 - [x] Review the selfie pilot with the catalog author. The author approved
       the additional landscape connection exercise in 003.5.
-- [ ] Collect the author's feedback on a mixed-direction node. Use Hallway
-      in `Evidence/GraphEngine/Calibration/EditPreference/Sidebar/review/03-inspect-hallway.png`.
+- [ ] Collect the author's feedback on a mixed-direction node. Use Hallway.
 - [x] Increase close-range local edge visibility. Keep distant bundles legible,
       isolate direct connections on selection and restore the previous F2
       overview state on deselection. Verify actual endpoints, folded branches,
@@ -189,25 +188,21 @@ for the first native pilot. Fixture weights are provisional.
       the runtime identity, existing exports and native pilot.
       On 2026-12-06, the installed package retained all 18 exports and passed
       six CTest groups. Two rankings, 262,144 seeded draws and 14 legacy
-      responses matched the references byte for byte. See the workspace
-      evidence in `Evidence/GraphEngine/Calibration/Integration/SDK/parity.json`.
+      responses matched the references byte for byte.
 - [x] Exercise weighted ranking and sampling through CatgirlsCLI and replay
       the historical command contracts.
       Release x64 passed 58 weighted cases and both legacy suites (108 and
       112 cases). The pilot produced 32,082, 27,789, 21,237 and 16,294
       portrait draws out of 32,768 seeds in Low, Normal, High and Chaos.
-      See `Evidence/GraphEngine/Calibration/Integration/CLI/weighted-replay.json`.
 - [x] Inspect effective selections, conflicts and score contributions in
       CatgirlsCalibrator. Check visibility, folds and anchor routing.
-      Coordination reviewed the portrait route and the seated-camera conflict
-      in `Evidence/GraphEngine/Calibration/Integration/Explorer/weighted-review.png`.
+      Coordination reviewed the portrait route and the seated-camera conflict.
       The folded view retained the canonical destination and both anchors.
 - [x] Exercise opt-in weighted scene selection and reproducible prompts in
       CatgirlsStudio. Check locks, legacy behavior and both publication modes.
       Both offline publications passed the scene and tamper checks. A seeded
       Chaos roll selected landscape with reading and produced a 1536 by 1024
-      request. No image was generated. See the workspace evidence in
-      `Evidence/GraphEngine/Calibration/Integration/Studio/README.md`.
+      request. No image was generated.
 - [x] Reconcile the three loaded modules and results against the same pilot.
       Run the [rollout checks](ROADMAP.md#acceptance-before-wider-rollout)
       for feasibility, locks, reproducibility, legacy parity and timing.
@@ -218,8 +213,7 @@ the normal process heap for tracing. Studio and CatalogCheck required shorter
 test paths after loader failures at 253 and 252 characters. The Studio probe
 recorded IL3000 because embedded WPF assemblies return an empty location.
 All three consumers loaded SDK 0.1.0.2 ABI 1 and reproduced the same 131,072
-format choices and ranking for `native-mirror-selfie-experiment-1`. See
-`Evidence/GraphEngine/Calibration/Integration/Qualification/runs/20261206T120125.409598Z/RESULTS.md`.
+format choices and ranking for `native-mirror-selfie-experiment-1`.
 The integration is qualified for stage 3.5. Production weights remain subject
 to author review.
 
@@ -256,8 +250,7 @@ On 2026-12-06, coordination reviewed the isolated Explorer candidate and
 replayed operation 13. The only authorable type is a directed preference.
 Landscape 3:2 was the fifth destination in the disposable exercise. The
 score went from 0 to −0.25 and returned to 0 after removal. All four catalog
-defaults remained intact. The reviewed preview and persistence sequence is
-in `Evidence/GraphEngine/Calibration/Connections/Explorer/preference-lifecycle.png`.
+defaults remained intact.
 The candidate and default Explorer each passed 10/10 tests. The default SDK
 remains 0.1.0.2. No production preference was saved.
 
@@ -291,8 +284,7 @@ The CLI and Studio reopened byte-identical fixture documents for update,
 reviewed zero and reset. Their complete rankings and breakdowns matched.
 The sidebar passed 10/10 tests on 0.1.0.3. Coordination reviewed Prefabs,
 Hallway with collapsed source details and the fixed selfie source.
-See `Evidence/GraphEngine/Calibration/EditPreference/` for separate Engine,
-CLI, Studio and Sidebar reports. The installed default remains 0.1.0.2.
+The installed default remains 0.1.0.2.
 
 The 0.1.0.4 Explorer passed 10/10 tests. Coordination reviewed the
 captured editor, reviewed zero and blocked camera in the hidden product
@@ -302,7 +294,6 @@ passed 5/5 checks using the documents written by Explorer. Engine, CLI
 and Studio CatalogCheck matched the complete Explorer ranking for +0.50,
 reviewed zero and removal. The last two scored zero with one and no
 contributions respectively. The review used disposable data only.
-See `Evidence/GraphEngine/Calibration/EditPreference/Qualification/runs/261206T151932216414Z/report.json`.
 
 ## Simulate a scene draw in Calibrator
 
@@ -332,7 +323,6 @@ matched the direct Engine result and verified repeatability, preference-file
 integrity, six pair blocks with a portrait lock, a domain with every
 alternative blocked, and the disabled button without a scene. The regular
 launcher used the resolved F5 command and working directory at `-1800,200`.
-[Qualification reports and captures](../Evidence/GraphEngine/Calibration/DrawInspector/README.md)
 
 ## Coordinate iterative weight calibration in chat
 
@@ -350,14 +340,13 @@ Use an isolated revision without changing production defaults.
       background, plus supported imported pairs. Retain context and abstentions.
       Pass01 accepted 1,588 positive, 384 negative and 259 explicit neutral
       weights. It kept 9,412 context-dependent cases, 3,051 unresolved cases
-      and 209 hard exclusions out of the global table. See the workspace
-      `Evidence/GraphEngine/Calibration/Batch/Pass01/Reconciled/verification.json`.
+      and 209 hard exclusions out of the global table.
 - [x] Compare neutral and weighted selection on matched unfiltered trials.
       Keep the 35 changed pairs for visual review separate from estimates.
       In 13,440 paired draws per mode, selections changed 2,812 times on
       Low, 1,307 on Normal, 446 on High and never on Chaos. In Studio,
       1,188 Normal changes affected content and 119 affected only format
-      or size. See `Pass01/Studio/PromptImpact/results.json`.
+      or size.
 - [ ] Check the positive mean against sparse coverage before adoption.
       In 193 Normal switches the selected alternative scored higher
       with only a strict subset of the positive evidence and unchanged
@@ -439,9 +428,7 @@ Use an isolated revision without changing production defaults.
       The 0.1.0.5 candidate passed 9/9 Engine and 13/13 integration checks.
       All three consumers accepted 1,024 and rejected 1,025. Editing at the
       limit preserved the other 1,023 weights. On the two-alternative control
-      the median ranking call rose from 3.58 to 11.36 ms. See the workspace
-      `Evidence/GraphEngine/Calibration/Capacity1024/Engine/capacity.json` and
-      `Capacity1024/Qualification/runs/261206T161814526688Z/report.json`.
+      the median ranking call rose from 3.58 to 11.36 ms.
 - [ ] 005.3b Qualify a versioned, indexed store without a pilot-sized global cap.
       Preserve the v1 replay. Test the full active set and atomic edits.
 - [ ] 005.4 Run a stratified calibration round against author anchors.
