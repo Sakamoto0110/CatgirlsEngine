@@ -291,3 +291,31 @@ See `.local/Pilot/v2/Coordination/PromptAudit/REPORT.md` in the workspace.
 
 Use the single-vertex pilot to check the calibration policy. For wider
 rollout, reconcile the independently reviewed rounds before adoption.
+
+## Documentation register
+
+**Document ID:** CGE-DOCS-ROADMAP
+**Lifecycle:** current
+**Authority role:** non-normative
+**Indexing:** include
+
+<!-- vaw-tracking:1 -->
+
+<!-- vaw:block id="CGE-DOCS-R001" -->
+## Trace a scoring report to its contract
+
+**Work ID:** CGE-DOCS-R001
+
+**Parent:** none
+
+**Status:** completed
+
+**Goal:** A preference can change how valid alternatives are ordered. To investigate a query, first separate contract eligibility, scoring and package selection.
+
+**Acceptance:** The ABI header, catalog packaging instructions and weighted request bounds each have their own working route. The weighted compatibility roadmap and task list retain their original content.
+
+**Child report:** CGE-DOCS-REPORT-001
+
+**Evidence:** [Documentation route check](docs/VALIDATIONS.md#documentation-route-check)
+
+<!-- vaw:end -->

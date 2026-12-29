@@ -440,3 +440,29 @@ Use an isolated revision without changing production defaults.
 - [ ] 005.7 Reconcile all consumers on the same revision. Review the
       distribution, costs and outstanding cases before author approval.
       Keep adoption and rollback separate from generation.
+
+## Documentation register
+
+**Document ID:** CGE-DOCS-TODO
+**Lifecycle:** current
+**Authority role:** non-normative
+**Indexing:** include
+
+<!-- vaw-tracking:1 -->
+
+<!-- vaw:block id="CGE-DOCS-T001" -->
+## Connect the ABI and packaging references
+
+**Work ID:** CGE-DOCS-T001
+
+**Parent:** [Trace a scoring report to its contract](ROADMAP.md#trace-a-scoring-report-to-its-contract)
+
+**Status:** completed
+
+**Acceptance:** Verify the [public header](include/CatgirlEngine/CatgirlEngine.h) and [catalog packaging instructions](packaging/README.md#catalog-252) against the [review criteria](docs/VALIDATION_REQUIREMENTS.md#verify-the-documentation-routes).
+
+**Child report:** none
+
+**Evidence:** [Documentation route check](docs/VALIDATIONS.md#documentation-route-check)
+
+<!-- vaw:end -->
