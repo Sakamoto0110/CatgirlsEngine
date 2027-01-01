@@ -1,5 +1,10 @@
 # Local CatgirlEngine packages
 
+For the first build, use the [public workspace instructions](https://github.com/Sakamoto0110/CatgirlsWorkspace#prepare-a-fresh-clone).
+They compile the engine, rebuild the scene catalog and install the verified
+consumer SDK. Only the historical SDK promotion procedure below needs a
+preserved 0.1.0.5 candidate.
+
 Run these commands from the independent CatgirlsEngine checkout in the
 Catgirls Workspace. The build uses Python 3, CMake and Visual Studio with the
 Desktop development with C++ workload. The default generator is Visual Studio
@@ -104,6 +109,10 @@ Load `manifest.json`, `graph.json` and `scene25.json` as exact bytes with
 `cge_v1_catalog_open`. Applications can stage those three files together in
 their own data directory. The Explorer map under
 `explorer/mapa_macros_grafo.json` is available for the visualizer.
+
+Studio stores the three frozen inputs under `data/scenes/2.5/` and the
+scene definition at `data/scene25.json`. Keep the editable workbench files
+in `data/catalogs/` out of this package.
 
 The catalog script snapshots the byte-matched Studio and Calibrator source
 documents and the Calibrator's base graph, layout continuity, map and Python

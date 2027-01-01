@@ -54,7 +54,10 @@ def snapshot_inputs(studio, explorer, snapshot):
 
     for name, expected in SOURCE_HASHES.items():
         relative_path = f"data/{name}" if name == "scene25.json" else f"data/source/{name}"
-        studio_source = read_pinned(studio / "data" / name, expected)
+        studio_data = studio / "data"
+        if name != "scene25.json":
+            studio_data = studio_data / "scenes" / "2.5"
+        studio_source = read_pinned(studio_data / name, expected)
         explorer_source = read_pinned(explorer / relative_path, expected)
         if studio_source != explorer_source:
             raise ValueError(f"The source worktrees disagree on {name}")
